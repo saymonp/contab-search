@@ -1,0 +1,35 @@
+# Distribution / packaging
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+*.pdf
+*.txt
+*.csv
+*.csv#
+*.ini
+fixtures/
+*.pkl
+
+# Serverless directories
+.serverless
+
+node_modules/
+.serverless/
+.pytest_cache/
+.vscode/
+__pycache__/
+*.py[cod]
+.env
